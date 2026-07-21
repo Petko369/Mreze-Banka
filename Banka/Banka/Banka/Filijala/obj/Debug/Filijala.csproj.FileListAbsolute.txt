@@ -1,0 +1,10 @@
+C:\Users\Lenovo\OneDrive\Radna povrsina\Aleksandar Mreze\Banka\Banka\Banka\Filijala\bin\Debug\Filijala.exe.config
+C:\Users\Lenovo\OneDrive\Radna povrsina\Aleksandar Mreze\Banka\Banka\Banka\Filijala\bin\Debug\Filijala.exe
+C:\Users\Lenovo\OneDrive\Radna povrsina\Aleksandar Mreze\Banka\Banka\Banka\Filijala\bin\Debug\Filijala.pdb
+C:\Users\Lenovo\OneDrive\Radna povrsina\Aleksandar Mreze\Banka\Banka\Banka\Filijala\bin\Debug\Common.dll
+C:\Users\Lenovo\OneDrive\Radna povrsina\Aleksandar Mreze\Banka\Banka\Banka\Filijala\bin\Debug\Common.pdb
+C:\Users\Lenovo\OneDrive\Radna povrsina\Aleksandar Mreze\Banka\Banka\Banka\Filijala\obj\Debug\Filijala.csproj.AssemblyReference.cache
+C:\Users\Lenovo\OneDrive\Radna povrsina\Aleksandar Mreze\Banka\Banka\Banka\Filijala\obj\Debug\Filijala.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\OneDrive\Radna povrsina\Aleksandar Mreze\Banka\Banka\Banka\Filijala\obj\Debug\Filijala.csproj.Up2Date
+C:\Users\Lenovo\OneDrive\Radna povrsina\Aleksandar Mreze\Banka\Banka\Banka\Filijala\obj\Debug\Filijala.exe
+C:\Users\Lenovo\OneDrive\Radna povrsina\Aleksandar Mreze\Banka\Banka\Banka\Filijala\obj\Debug\Filijala.pdb

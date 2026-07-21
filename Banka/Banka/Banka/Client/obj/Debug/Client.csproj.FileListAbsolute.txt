@@ -1,0 +1,21 @@
+C:\Users\Lenovo\OneDrive\Radna povrsina\mreze proj\mreze proj\Parking\Client\bin\Debug\Client.exe.config
+C:\Users\Lenovo\OneDrive\Radna povrsina\mreze proj\mreze proj\Parking\Client\bin\Debug\Client.exe
+C:\Users\Lenovo\OneDrive\Radna povrsina\mreze proj\mreze proj\Parking\Client\bin\Debug\Client.pdb
+C:\Users\Lenovo\OneDrive\Radna povrsina\mreze proj\mreze proj\Parking\Client\bin\Debug\Domain.dll
+C:\Users\Lenovo\OneDrive\Radna povrsina\mreze proj\mreze proj\Parking\Client\bin\Debug\Domain.pdb
+C:\Users\Lenovo\OneDrive\Radna povrsina\mreze proj\mreze proj\Parking\Client\obj\Debug\Client.csproj.AssemblyReference.cache
+C:\Users\Lenovo\OneDrive\Radna povrsina\mreze proj\mreze proj\Parking\Client\obj\Debug\Client.csproj.SuggestedBindingRedirects.cache
+C:\Users\Lenovo\OneDrive\Radna povrsina\mreze proj\mreze proj\Parking\Client\obj\Debug\Client.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\OneDrive\Radna povrsina\mreze proj\mreze proj\Parking\Client\obj\Debug\Client.csproj.CopyComplete
+C:\Users\Lenovo\OneDrive\Radna povrsina\mreze proj\mreze proj\Parking\Client\obj\Debug\Client.exe
+C:\Users\Lenovo\OneDrive\Radna povrsina\mreze proj\mreze proj\Parking\Client\obj\Debug\Client.pdb
+C:\Users\Lenovo\OneDrive\Radna povrsina\Aleksandar Mreze\Banka\Banka\Banka\Client\bin\Debug\Client.exe.config
+C:\Users\Lenovo\OneDrive\Radna povrsina\Aleksandar Mreze\Banka\Banka\Banka\Client\bin\Debug\Client.exe
+C:\Users\Lenovo\OneDrive\Radna povrsina\Aleksandar Mreze\Banka\Banka\Banka\Client\bin\Debug\Client.pdb
+C:\Users\Lenovo\OneDrive\Radna povrsina\Aleksandar Mreze\Banka\Banka\Banka\Client\bin\Debug\Common.dll
+C:\Users\Lenovo\OneDrive\Radna povrsina\Aleksandar Mreze\Banka\Banka\Banka\Client\bin\Debug\Common.pdb
+C:\Users\Lenovo\OneDrive\Radna povrsina\Aleksandar Mreze\Banka\Banka\Banka\Client\obj\Debug\Client.csproj.AssemblyReference.cache
+C:\Users\Lenovo\OneDrive\Radna povrsina\Aleksandar Mreze\Banka\Banka\Banka\Client\obj\Debug\Client.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\OneDrive\Radna povrsina\Aleksandar Mreze\Banka\Banka\Banka\Client\obj\Debug\Client.exe
+C:\Users\Lenovo\OneDrive\Radna povrsina\Aleksandar Mreze\Banka\Banka\Banka\Client\obj\Debug\Client.pdb
+C:\Users\Lenovo\OneDrive\Radna povrsina\Aleksandar Mreze\Banka\Banka\Banka\Client\obj\Debug\Client.csproj.Up2Date
